@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Купон от тату-мастера Ксении М.</title>
+  <style>
+    /* Подключение кастомного шрифта. 
+       Вам нужно скачать файл шрифта и положить рядом с HTML-файлом. 
+       Если шрифта не будет, сработает запасной Georgia. */
+    @font-face {
+      font-family: 'Betmo';
+      src: url('Betmo-Regular-Cyr.woff2') format('woff2'),
+           url('Betmo-Regular-Cyr.ttf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      /* Глубокий зеленый фон, как вы просили */
+      background-color: #294433;
+      /* Запасной шрифт, если Betmo не загрузится */
+      font-family: 'Betmo', 'Georgia', serif; 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem;
+      color: #294433;
+    }
+
+    /* --- Элегантная карточка --- */
+    .card {
+      background-color: #DEC09A; /* Бежевый */
+      max-width: 680px;
+      width: 100%;
+      padding: 4rem 3.5rem;
+      border-radius: 2px; /* Минимум скруглений для элегантности */
+      box-shadow: 
+        0 30px 60px -15px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(116, 31, 50, 0.2); /* Тонкая бордовая рамка */
+      position: relative;
+      text-align: center;
+    }
+
+    /* Декоративная внутренняя рамка */
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      right: 15px;
+      bottom: 15px;
+      border: 1px solid rgba(116, 31, 50, 0.3); /* Бордовый */
+      border-radius: 1px;
+      pointer-events: none;
+    }
+
+    /* --- Типографика --- */
+    .coupon-title {
+      font-size: 1.1rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: #741F32; /* Бордовый */
+      margin-bottom: 1.5rem;
+      font-weight: normal;
+    }
+
+    .coupon-amount {
+      font-size: 4rem;
+      color: #741F32;
+      line-height: 1;
+      margin-bottom: 2.5rem;
+      font-weight: normal;
+    }
+
+    .coupon-amount span {
+      font-size: 2rem;
+      vertical-align: middle;
+      margin-left: 0.2rem;
+    }
+
+    .main-text {
+      font-size: 1.25rem;
+      line-height: 1.8;
+      margin-bottom: 2rem;
+      color: #1e2b24;
+    }
+
+    /* Выделение правил */
+    .rules {
+      margin: 2.5rem 0;
+      padding: 1.5rem 0;
+      border-top: 1px solid rgba(116, 31, 50, 0.2);
+      border-bottom: 1px solid rgba(116, 31, 50, 0.2);
+      font-size: 1.15rem;
+      line-height: 1.8;
+    }
+
+    .rules strong {
+      color: #741F32;
+      font-weight: normal;
+      border-bottom: 1px dashed rgba(116, 31, 50, 0.5);
+      padding-bottom: 2px;
+    }
+
+    .footer-text {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      margin-top: 2rem;
+    }
+
+    .signature {
+      margin-top: 2rem;
+      font-size: 1.3rem;
+      color: #741F32;
+      font-style: italic;
+    }
+
+    /* Адаптивность для мобильных */
+    @media (max-width: 600px) {
+      .card {
+        padding: 3rem 1.5rem;
+      }
+      .card::before {
+        top: 10px; left: 10px; right: 10px; bottom: 10px;
+      }
+      .coupon-amount {
+        font-size: 3rem;
+      }
+      .main-text, .rules, .footer-text {
+        font-size: 1.1rem;
+        line-height: 1.7;
+      }
+      .signature {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="coupon-title">Подарочный купон</div>
+    <div class="coupon-amount">500 <span>₽</span></div>
+
+    <p class="main-text">
+      В ваши прекрасные руки попал небольшой подарок от меня, вашего мастера тату.
+    </p>
+
+    <div class="rules">
+      Чтобы воспользоваться купоном, необходимо узнать всего <strong>три правила</strong>:<br><br>
+      1. Записаться заранее (это можно сделать, написав мне в сообщения в группе ВКонтакте).<br>
+      2. Воспользоваться купоном с 1 января по 31 марта 2027 г.<br>
+      3. Обязательно предъявить купон при посещении студии.
+    </div>
+
+    <p class="footer-text">
+      Я желаю вам волшебных праздников и с нетерпением буду ждать нашей встречи.
+    </p>
+
+    <div class="signature">
+      Ваш тату-мастер,<br>Ксения М.
+    </div>
+  </div>
+
+</body>
+</html>
